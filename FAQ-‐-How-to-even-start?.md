@@ -1,0 +1,1 @@
+You can configure the module on Magento backend, in `Store Configuration -> Sales -> Delivery Methods`.
